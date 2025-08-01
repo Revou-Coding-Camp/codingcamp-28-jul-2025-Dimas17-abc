@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
   <title>My Website</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-
 <body>
   <header>
     <div class="logo">
@@ -19,46 +18,135 @@
     </nav>
   </header>
 
-  <section id="home">
-    <h2>Hi Dimas, Welcome To Website</h2>
-    <p>Ini adalah website latihan pertama</p>
+ <section id="home">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Hi <span class="highlight">Dimas</span>, Welcome To Our Website</h1>
+        <p class="tagline">Ini adalah website latihan pertama dengan desain yang konsisten</p>
 
-  </section>
-
-  <section id="profile">
-    <h2>Our Headquarter</h2>
-    <div class="circles">
-      <div><div class="circle"></div><p>Jakarta</p></div>
-      <div><div class="circle"></div><p>Bandung</p></div>
-      <div><div class="circle"></div><p>Surabaya</p></div>
+        <div class="cta-box">
+          <p>Kami berkomitmen pada inovasi dan pelayanan terbaik dengan nilai-nilai:</p>
+          <div class="value-pills">
+            <span class="pill integrity">Integrity</span>
+            <span class="pill innovation">Innovation</span>
+            <span class="pill collaboration">Collaboration</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section id="message-us">
-    <h2>Message Us</h2>
-    <div class="form-container">
-      <form id="contactForm">
-        <label>Nama:</label>
-        <input type="text" id="name" required>
+  <section id="profile">
+    <div class="container">
+      <div class="intro">
+        <h1>Our Profile</h1>
+        <p class="tagline">Kami adalah tim yang berkomitmen pada inovasi dan pelayanan terbaik.</p>
+      </div>
 
-        <label>Tanggal Lahir:</label>
-        <input type="date" id="dob" required>
-
-        <label>Jenis Kelamin:</label>
-        <div class="gender">
-          <input type="radio" name="gender" value="Laki-Laki" required> Laki-Laki
-          <input type="radio" name="gender" value="Perempuan"> Perempuan
+      <div class="grid">
+        <div class="box about">
+          <h2>About Us</h2>
+          <p>
+            Kami adalah perusahaan teknologi yang berdedikasi untuk memberikan solusi digital inovatif.
+            Sejak didirikan pada 2020, kami telah membantu ratusan klien mencapai tujuan mereka melalui 
+            teknologi yang andal dan desain yang fungsional.
+          </p>
+        </div>
+        <div class="box visi">
+          <h2>Visi</h2>
+          <p>
+            Menjadi perusahaan teknologi terdepan di Indonesia yang menciptakan dampak sosial positif
+            melalui transformasi digital.
+          </p>
+        </div>
+        <div class="box misi">
+          <h2>Misi</h2>
+          <ul>
+            <li>Mengembangkan produk digital berkualitas tinggi.</li>
+            <li>Memberikan layanan terbaik bagi pelanggan.</li>
+            <li>Mendorong pertumbuhan tim yang kreatif dan profesional.</li>
+          </ul>
         </div>
 
-        <label>Pesan:</label>
-        <textarea id="message" required></textarea>
+        <div class="box core">
+          <h2>Our Core Values</h2>
+          <div class="values">
+            <div class="value">
+              <span>01</span>
+              <div>
+                <h3>Integrity</h3>
+                <p>Kami menjunjung tinggi kejujuran dan tanggung jawab.</p>
+              </div>
+            </div>
+            <div class="value">
+              <span>02</span>
+              <div>
+                <h3>Innovation</h3>
+                <p>Kami terus mencari cara baru untuk berkembang.</p>
+              </div>
+            </div>
+            <div class="value">
+              <span>03</span>
+              <div>
+                <h3>Collaboration</h3>
+                <p>Kami percaya kekuatan tim membawa hasil luar biasa.</p>
+              </div>
+            </div>
+          </div>
+        </div>
 
-        <button type="submit">Submit</button>
-      </form>
+      </div>
+    </div>
+  </section>
 
-      <div class="output">
-        <p id="currentTime"></p>
-        <div id="submittedData"></div>
+  
+
+<section id="message-us">
+    <div class="container">
+      <div class="intro">
+        <h1>Message Us</h1>
+        <p class="tagline">We'd love to hear from you. Send us your questions or feedback.</p>
+      </div>
+
+      <div class="form-container">
+        <form id="contactForm" class="box">
+          <div class="form-group">
+            <label for="name">Nama:</label>
+            <input type="text" id="name" required class="form-input" />
+          </div>
+
+          <div class="form-group">
+            <label for="dob">Tanggal Lahir:</label>
+            <input type="date" id="dob" required class="form-input" />
+          </div>
+
+          <div class="form-group">
+            <label>Jenis Kelamin:</label>
+            <div class="gender">
+              <label class="radio-option">
+                <input type="radio" name="gender" value="Laki-Laki" required />
+                <span>Laki-Laki</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="gender" value="Perempuan" />
+                <span>Perempuan</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Pesan:</label>
+            <textarea id="message" required class="form-input"></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+
+        <div class="output box">
+          <h2>Your Message</h2>
+          <p id="currentTime"></p>
+          <div id="submittedData" class="output-data"></div>
+        </div>
       </div>
     </div>
   </section>
